@@ -1,0 +1,687 @@
+#title(学校別キャラクター一覧)
+
+#include(キャラクター一覧ヘッダー,notitle)
+
+RIGHT:最終更新日時:&lastmod;
+
+&size(24){&color(#ff0000){編集者様へ:レイアウトが崩れてしまうため、このページではGUI編集を行わないで下さい。};};
+
+#contents
+
+*&ref(img/School_Icon_ABYDOS.png,nolink,zoom,85x85);アビドス高等学校 [#abydos]
+**対策委員会 [#CountermeasuresCouncil]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ホシノ_icon.png,100x100,ホシノ);>ホシノ]]&br;[[&size(11){ホシノ&br;&nbsp;};>ホシノ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/シロコ_icon.png,100x100,シロコ);>シロコ]]&br;[[&size(11){シロコ&br;&nbsp;};>シロコ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/ノノミ_icon.png,100x100,ノノミ);>ノノミ]]&br;[[&size(11){ノノミ&br;&nbsp;};>ノノミ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/アヤネ_icon.png,100x100,アヤネ);>アヤネ]]&br;[[&size(11){アヤネ&br;&nbsp;};>アヤネ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/セリカ_icon.png,100x100,セリカ);>セリカ]]&br;[[&size(11){セリカ&br;&nbsp;};>セリカ]]  |
+}}
+
+**アビドス生徒会 [#AbydosStudentCouncil]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/シロコ＊テラー_icon.png,100x100,シロコ＊テラー);>シロコ＊テラー]]&br;[[&size(11){シロコ＊テラー&br;&nbsp;};>シロコ＊テラー]]|
+}}
+
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ユメ_icon.png,100x100,ユメ);>ユメ]]&br;[[&size(11){ユメ&br;&nbsp;};>ユメ]]|
+}}
+
+
+----
+*&ref(img/School_Icon_Arius2.png,nolink,zoom,85x85);アリウス分校 [#arius]
+**アリウススクワッド [#AriusSquad]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/サオリ_icon.png,100x100,サオリ);>サオリ]]&br;[[&size(11){サオリ&br;&nbsp;};>サオリ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/アツコ_icon.png,100x100,アツコ);>アツコ]]&br;[[&size(11){アツコ&br;&nbsp;};>アツコ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ヒヨリ_icon.png,100x100,ヒヨリ);>ヒヨリ]]&br;[[&size(11){ヒヨリ&br;&nbsp;};>ヒヨリ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ミサキ_icon.png,100x100,ミサキ);>ミサキ]]&br;[[&size(11){ミサキ&br;&nbsp;};>ミサキ]]|
+}}
+
+
+**ニコメディアトゥループ [#NicomediaTroop]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/スバル_icon.png,100x100,スバル);>スバル]]&br;[[&size(11){スバル&br;&nbsp;};>スバル]]|
+}}
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/マイア_icon.png,100x100,マイア);>マイア]]&br;[[&size(11){マイア&br;&nbsp;};>マイア]]|
+}}
+
+
+----
+*&ref(img/School_Icon_VALKYRIE.png,nolink,zoom,85x85);ヴァルキューレ警察学校 [#valkyrie]
+**公安局 [#PublicPeaceBureau]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/カンナ_icon.png,100x100,カンナ);>カンナ]]&br;[[&size(11){カンナ&br;&nbsp;};>カンナ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/コノカ_icon.png,100x100,コノカ);>コノカ]]&br;[[&size(11){コノカ&br;&nbsp;};>コノカ]]|
+}}
+
+**矯正局 [#CorrectionalBureau]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ミスズ_icon.png,100x100,ミスズ);>ミスズ]]&br;[[&size(11){ミスズ&br;&nbsp;};>ミスズ]]|
+}}
+
+**生活安全局 [#PublicSafetyBereau]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/キリノ_icon.png,100x100,キリノ);>キリノ]]&br;[[&size(11){キリノ&br;&nbsp;};>キリノ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/フブキ_icon.png,100x100,フブキ);>フブキ]]&br;[[&size(11){フブキ&br;&nbsp;};>フブキ]]|
+}}
+----
+*オデュッセイア海洋高等学校 [#odyssey]
+**トライデント [#Trident]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/スミカ_icon.png,100x100,スミカ);>スミカ]]&br;[[&size(11){スミカ&br;&nbsp;};>スミカ]]|
+
+}}
+----
+*&ref(img/School_Icon_KRONOS_2.png,nolink,zoom,85x85);クロノススクール [#kronos]
+**報道部 [#KronosSchoolOfJurnalism]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/マイ_icon.png,100x100,マイ);>マイ]]&br;[[&size(11){マイ&br;&nbsp;};>マイ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/シノン_icon.png,100x100);>シノン]]&br;[[&size(11){シノン&br;&nbsp;};>シノン]]|
+}}
+
+
+----
+*&ref(img/School_Icon_GEHENNA.png,nolink,zoom,85x85);ゲヘナ学園 [#gehenna]
+**&ref(img/Club_Icon_万魔殿.png,nolink,zoom,85x85);万魔殿 [#PandemoniumSociety]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/マコト_icon.png,100x100,マコト);>マコト]]&br;[[&size(11){マコト&br;&nbsp;};>マコト]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/サツキ_icon.png,100x100,サツキ);>サツキ]]&br;[[&size(11){サツキ&br;&nbsp;};>サツキ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/イロハ_icon.png,100x100,イロハ);>イロハ]]&br;[[&size(11){イロハ&br;&nbsp;};>イロハ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/チアキ_icon.png,100x100,チアキ);>チアキ]]&br;[[&size(11){チアキ&br;&nbsp;};>チアキ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/イブキ_icon2.png,100x100,イブキ);>イブキ]]&br;[[&size(11){イブキ&br;&nbsp;};>イブキ]]|
+
+}}
+
+**&ref(img/Club_Icon_風紀委員会.png,nolink,zoom,85x85);風紀委員会 [#DisciplinaryCommittee]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ヒナ_icon.png,100x100,ヒナ);>ヒナ]]&br;[[&size(11){ヒナ&br;&nbsp;};>ヒナ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/アコ_仮icon.png,zoom,100x100,アコ);>アコ]]&br;[[&size(11){アコ&br;&nbsp;};>アコ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/イオリ_icon.png,100x100,イオリ);>イオリ]]&br;[[&size(11){イオリ&br;&nbsp;};>イオリ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/チナツ_icon.png,100x100,チナツ);>チナツ]]&br;[[&size(11){チナツ&br;&nbsp;};>チナツ]]|
+}}
+
+**&ref(img/Club_Icon_便利屋68.png,nolink,zoom,85x85);便利屋68 [#ProblemSolver68]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/アル_icon.png,100x100,アル);>アル]]&br;[[&size(11){アル&br;&nbsp;};>アル]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/カヨコ_icon.png,100x100,カヨコ);>カヨコ]]&br;[[&size(11){カヨコ&br;&nbsp;};>カヨコ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/ムツキ_icon.png,100x100,ムツキ);>ムツキ]]&br;[[&size(11){ムツキ&br;&nbsp;};>ムツキ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/ハルカ_icon.png,100x100,ハルカ);>ハルカ]]&br;[[&size(11){ハルカ&br;&nbsp;};>ハルカ]]|
+}}
+
+**&ref(img/Club_Icon_美食研究会.png,nolink,zoom,85x85);美食研究会 [#GourmetResearchSociety]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ハルナ_icon.png,100x100,ハルナ);>ハルナ]]&br;[[&size(11){ハルナ&br;&nbsp;};>ハルナ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/イズミ_icon.png,100x100,イズミ);>イズミ]]&br;[[&size(11){イズミ&br;&nbsp;};>イズミ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/アカリ_icon.png,100x100,アカリ);>アカリ]]&br;[[&size(11){アカリ&br;&nbsp;};>アカリ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/ジュンコ_icon.png,100x100,ジュンコ);>ジュンコ]]&br;[[&size(11){ジュンコ&br;&nbsp;};>ジュンコ]]|
+}}
+
+**給食部 [#SchoolLunchClub]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/フウカ_icon.png,100x100,フウカ);>フウカ]]&br;[[&size(11){フウカ&br;&nbsp;};>フウカ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/ジュリ_icon.png,100x100,ジュリ);>ジュリ]]&br;[[&size(11){ジュリ&br;&nbsp;};>ジュリ]]|
+}}
+
+**救急医学部 [#MedicalEmergencyClub]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/セナ_icon.png,100x100,セナ);>セナ]]&br;[[&size(11){セナ&br;&nbsp;};>セナ]]|
+}}
+
+**温泉開発部 [#HotSpringsDepartment]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/カスミ_icon.png,100x100,カスミ);>カスミ]]&br;[[&size(11){カスミ&br;&nbsp;};>カスミ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/メグ_icon.png,100x100,メグ);>メグ]]&br;[[&size(11){メグ&br;&nbsp;};>メグ]]|
+}}
+
+**キラキラ部 [#SparkleClub]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/キララ_icon.png,100x100,キララ);>キララ]]&br;[[&size(11){キララ&br;&nbsp;};>キララ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/エリカ_icon.png,100x100,エリカ);>エリカ]]&br;[[&size(11){エリカ&br;&nbsp;};>エリカ]]|
+}}
+
+
+**ゲヘナ再興委員会 [#GehennaRevivalCommittee]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/マユミ_icon.png,100x100,マユミ);>マユミ]]&br;[[&size(11){マユミ&br;&nbsp;};>マユミ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/カレン_icon.png,100x100,カレン);>カレン]]&br;[[&size(11){カレン&br;&nbsp;};>カレン]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ショウコ_icon.png,100x100,ショウコ);>ショウコ]]&br;[[&size(11){ショウコ&br;&nbsp;};>ショウコ]]|
+
+}}
+
+
+----
+*&ref(img/School_Icon_SHANHAIJING.png,nolink,zoom,85x85);山海経高級中学校 [#shanhaijing]
+**玄龍門 [#Genryumon]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/キサキ_icon_v2.png,100x100,キサキ);>キサキ]]&br;[[&size(11){キサキ&br;&nbsp;};>キサキ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ミナ_icon.png,100x100,ミナ);>ミナ]]&br;[[&size(11){ミナ&br;&nbsp;};>ミナ]]|
+}}
+
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/カナエ_icon.png,100x100,カナエ);>カナエ]]&br;[[&size(11){カナエ&br;&nbsp;};>カナエ]]|
+}}
+
+
+**錬丹術研究会 [#EasternAlchemySociety]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/サヤ_icon.png,100x100,サヤ);>サヤ]]&br;[[&size(11){サヤ&br;&nbsp;};>サヤ]]|
+}}
+
+**梅花園 [#PlumBlossomGarden]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/シュン_icon.png,100x100,シュン);>シュン]]&br;[[&size(11){シュン&br;&nbsp;};>シュン]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ココナ_icon.png,100x100,ココナ);>ココナ]]&br;[[&size(11){ココナ&br;&nbsp;};>ココナ]]|
+}}
+
+**玄武商会 [#BlackTortoisePromenade]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ルミ_icon.png,100x100,ルミ);>ルミ]]&br;[[&size(11){ルミ&br;&nbsp;};>ルミ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/レイジョ_icon.png,100x100,レイジョ);>レイジョ]]&br;[[&size(11){レイジョ&br;&nbsp;};>レイジョ]]|
+}}
+
+**京劇部 [#PekingOpera]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/カグヤ_icon.png,100x100,カグヤ);>カグヤ]]&br;[[&size(11){カグヤ&br;&nbsp;};>カグヤ]]|
+}}
+
+
+----
+*&ref(img/School_Icon_TRINITY.png,nolink,zoom,85x85);トリニティ総合学園 [#trinity]
+**&ref(img/Club_Icon_ティーパーティー.png,nolink,zoom,85x85);ティーパーティー [#TeaParty]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ナギサ_icon.png,100x100,ナギサ);>ナギサ]]&br;[[&size(11){ナギサ&br;&nbsp;};>ナギサ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ミカ_仮icon.png,100x100,ミカ);>ミカ]]&br;[[&size(11){ミカ&br;&nbsp;};>ミカ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/セイア_icon_立ち絵準拠.png,100x100,セイア);>セイア]]&br;[[&size(11){セイア&br;&nbsp;};>セイア]]|
+}}
+
+**&ref(img/Club_Icon_正義実現委員会.png,nolink,zoom,85x85);正義実現委員会 [#JusticeTaskForce]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ツルギ_icon.png,100x100,ツルギ);>ツルギ]]&br;[[&size(11){ツルギ&br;&nbsp;};>ツルギ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/ハスミ_icon.png,100x100,ハスミ);>ハスミ]]&br;[[&size(11){ハスミ&br;&nbsp;};>ハスミ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/マシロ_icon.png,100x100,マシロ);>マシロ]]&br;[[&size(11){マシロ&br;&nbsp;};>マシロ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/イチカ_icon.png,100x100,イチカ);>イチカ]]&br;[[&size(11){イチカ&br;&nbsp;};>イチカ]]|
+}}
+
+**シスターフッド [#Sisterhood]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/サクラコ_icon2.png,100x100,サクラコ);>サクラコ]]&br;[[&size(11){サクラコ&br;&nbsp;};>サクラコ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ヒナタ_icon.png,100x100,ヒナタ);>ヒナタ]]&br;[[&size(11){ヒナタ&br;&nbsp;};>ヒナタ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/マリー_icon.png,100x100,マリー);>マリー]]&br;[[&size(11){マリー&br;&nbsp;};>マリー]]|
+}}
+
+**図書委員会 [#LibraryCommittee]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ウイ_icon.png,100x100,ウイ);>ウイ]]&br;[[&size(11){ウイ&br;&nbsp;};>ウイ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/シミコ_icon.png,100x100,シミコ);>シミコ]]&br;[[&size(11){シミコ&br;&nbsp;};>シミコ]]|
+}}
+
+**補習授業部 [#MakeupWorkClub]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ヒフミ_icon.png,100x100,ヒフミ);>ヒフミ]]&br;[[&size(11){ヒフミ&br;&nbsp;};>ヒフミ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/アズサ_icon.png,100x100);>アズサ]]&br;[[&size(11){アズサ&br;&nbsp;};>アズサ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/コハル_icon.png,100x100);>コハル]]&br;[[&size(11){コハル&br;&nbsp;};>コハル]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/ハナコ_icon.png,100x100,ハナコ);>ハナコ]]&br;[[&size(11){ハナコ&br;&nbsp;};>ハナコ]]|
+}}
+
+**&ref(img/Club_Icon_放課後スイーツ部.png,nolink,zoom,85x85);放課後スイーツ部 [#AfterSchoolSweetsClub]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ナツ_icon.png,100x100,ナツ);>ナツ]]&br;[[&size(11){ナツ&br;&nbsp;};>ナツ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/カズサ_icon2.png,100x100,カズサ);>カズサ]]&br;[[&size(11){カズサ&br;&nbsp;};>カズサ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/アイリ_icon.png,100x100,アイリ);>アイリ]]&br;[[&size(11){アイリ&br;&nbsp;};>アイリ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/ヨシミ_icon.png,100x100,ヨシミ);>ヨシミ]]&br;[[&size(11){ヨシミ&br;&nbsp;};>ヨシミ]]|
+}}
+
+**救護騎士団 [#RemedialKnights]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ミネ_icon.png,100x100,ミネ);>ミネ]]&br;[[&size(11){ミネ&br;&nbsp;};>ミネ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/ハナエ_icon.png,100x100,ハナエ);>ハナエ]]&br;[[&size(11){ハナエ&br;&nbsp;};>ハナエ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/セリナ_icon.png,100x100,セリナ);>セリナ]]&br;[[&size(11){セリナ&br;&nbsp;};>セリナ]]|
+}}
+
+**トリニティ自警団 [#VigilanteCrew]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/スズミ_icon.png,100x100,スズミ);>スズミ]]&br;[[&size(11){スズミ&br;&nbsp;};>スズミ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/レイサ_icon.png,100x100,レイサ);>レイサ]]&br;[[&size(11){レイサ&br;&nbsp;};>レイサ]]|
+}}
+
+**部活なし（中退） [#SuspendedNA02]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/ラブ_icon.png,100x100);>ラブ]]&br;[[&size(11){ラブ&br;&nbsp;};>ラブ]]|
+}}
+
+----
+*&ref(img/School_Icon_HIGHLANDER.png,nolink,zoom,85x85);ハイランダー鉄道学園 [#highlander]
+**CCC [#CentralControlCenter]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ヒカリ_icon.png,100x100);>ヒカリ]]&br;[[&size(11){ヒカリ&br;&nbsp;};>ヒカリ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ノゾミ_icon.png,100x100);>ノゾミ]]&br;[[&size(11){ノゾミ&br;&nbsp;};>ノゾミ]]|
+}}
+
+**ハイランダー監理室 [#HighlanderAdministration]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/スオウ_icon2.png,100x100);>スオウ]]&br;[[&size(11){スオウ&br;&nbsp;};>スオウ]]|
+}}
+
+**貨物輸送管理部 [#FreightLogisticsDepartment]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/アオバ_icon.png,100x100);>アオバ]]&br;[[&size(11){アオバ&br;&nbsp;};>アオバ]]|
+}}
+
+
+----
+*&ref(img/School_Icon_HYAKKIYAKO.png,nolink,zoom,85x85);百鬼夜行連合学院 [#hyakkiyako]
+**陰陽部 [#YinYangClub]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ニヤ_icon.png,100x100,ニヤ);>ニヤ]]&br;[[&size(11){ニヤ&br;&nbsp;};>ニヤ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/カホ_icon.png,100x100,カホ);>カホ]]&br;[[&size(11){カホ&br;&nbsp;};>カホ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/チセ_icon.png,,100x100,チセ);>チセ]]&br;[[&size(11){チセ&br;&nbsp;};>チセ]]|
+
+}}
+
+**百花繚乱紛争調停委員会 [#HyakkayouranResolutionCouncil]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ナグサ_icon2.png,100x100);>ナグサ]]&br;[[&size(11){ナグサ&br;&nbsp;};>ナグサ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/レンゲ_icon.png,100x100);>レンゲ]]&br;[[&size(11){レンゲ&br;&nbsp;};>レンゲ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/キキョウ_icon.png,100x100);>キキョウ]]&br;[[&size(11){キキョウ&br;&nbsp;};>キキョウ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ユカリ_icon.png,100x100,ユカリ);>ユカリ]]&br;[[&size(11){ユカリ&br;&nbsp;};>ユカリ]]|
+}}
+
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/アヤメ_icon.png,100x100,アヤメ);>アヤメ]]&br;[[&size(11){アヤメ&br;&nbsp;};>アヤメ]]|
+}}
+**お祭り運営委員会 [#FestivalOperationsDepartment]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/シズコ_icon.png,100x100,シズコ);>シズコ]]&br;[[&size(11){シズコ&br;&nbsp;};>シズコ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/フィーナ_icon.png,100x100,フィーナ);>フィーナ]]&br;[[&size(11){フィーナ&br;&nbsp;};>フィーナ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ウミカ_icon2.png,100x100,ウミカ);>ウミカ]]&br;[[&size(11){ウミカ&br;&nbsp;};>ウミカ]]|
+}}
+
+**忍術研究部 [#NinjutsuResearchClub]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/ミチル_icon.png,100x100,ミチル);>ミチル]]&br;[[&size(11){ミチル&br;&nbsp;};>ミチル]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/イズナ_icon.png,,100x100,イズナ);>イズナ]]&br;[[&size(11){イズナ&br;&nbsp;};>イズナ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ツクヨ_icon.png,100x100,ツクヨ);>ツクヨ]]&br;[[&size(11){ツクヨ&br;&nbsp;};>ツクヨ]]|
+}}
+
+**修行部 [#InnerDisciplineClub]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/ツバキ_icon.png,100x100,ツバキ);>ツバキ]]&br;[[&size(11){ツバキ&br;&nbsp;};>ツバキ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ミモリ_仮icon.png,100x100,ミモリ);>ミモリ]]&br;[[&size(11){ミモリ&br;&nbsp;};>ミモリ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/カエデ_仮icon.png,100x100,カエデ);>カエデ]]&br;[[&size(11){カエデ&br;&nbsp;};>カエデ]]|
+}}
+
+**魑魅一座 [#StreetGhostTroupe]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/アラタ_icon.png,100x100);>アラタ]]&br;[[&size(11){アラタ&br;&nbsp;};>アラタ]]|
+}}
+
+**花鳥風月部 [#NaturesBeauty]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/コクリコ_icon.png,100x100);>コクリコ]]&br;[[&size(11){コクリコ&br;&nbsp;};>コクリコ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/シュロ_icon.png,100x100);>シュロ]]&br;[[&size(11){シュロ&br;&nbsp;};>シュロ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/アザミ_icon.png,100x100,アザミ);>アザミ]]&br;[[&size(11){アザミ&br;&nbsp;};>アザミ]]|
+}}
+
+**人力車部 [#JinRikisha]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/人力車引き_icon.png,100x100,ナツキ);>ナツキ]]&br;[[&size(11){ナツキ&br;&nbsp;};>ナツキ]]|
+}}
+
+**部活なし（停学中） [#SuspendedNA01]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ワカモ_仮icon.png,100x100,ワカモ);>ワカモ]]&br;[[&size(11){ワカモ&br;&nbsp;};>ワカモ]]|
+}}
+
+**大預言者 [#GreatProphet]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/クズノハ_icon.png,100x100,クズノハ);>クズノハ]]&br;[[&size(11){クズノハ&br;&nbsp;};>クズノハ]]|
+}}
+
+
+----
+*&ref(img/School_Icon_MILLENNIUM.png,nolink,zoom,85x85);ミレニアムサイエンススクール [#millennium]
+**&ref(img/Club_Icon_セミナー.png,nolink,zoom,85x85);セミナー [#Seminar]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/リオ_icon.png,100x100);>リオ]]&br;[[&size(11){リオ&br;&nbsp;};>リオ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/ユウカ_icon.png,100x100,ユウカ);>ユウカ]]&br;[[&size(11){ユウカ&br;&nbsp;};>ユウカ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ノア_icon.png,100x100,ノア);>ノア]]&br;[[&size(11){ノア&br;&nbsp;};>ノア]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br; [[&ref(img/コユキ_icon.png,100x100);>コユキ]]&br;[[&size(11){コユキ&br;&nbsp;};>コユキ]]|
+
+}}
+
+**&ref(img/Club_Icon_ゲーム開発部.png,nolink,zoom,85x85);ゲーム開発部 [#GameDevelopmentDepartment]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ユズ_icon.png,100x100,ユズ);>ユズ]]&br;[[&size(11){ユズ&br;&nbsp;};>ユズ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/モモイ_icon.png,100x100,モモイ);>モモイ]]&br;[[&size(11){モモイ&br;&nbsp;};>モモイ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ミドリ_icon.png,100x100,ミドリ);>ミドリ]]&br;[[&size(11){ミドリ&br;&nbsp;};>ミドリ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/アリス_icon.png,100x100,アリス);>アリス]]&br;[[&size(11){アリス&br;&nbsp;};>アリス]]|
+}}
+
+**&ref(img/Club_Icon_CleaningAndClearing.png,nolink,zoom,85x85);Cleaning & Clearing [#CleaningAndClearing]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ネル_icon.png,100x100,ネル);>ネル]]&br;[[&size(11){ネル&br;&nbsp;};>ネル]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/アスナ_icon.png,100x100,アスナ);>アスナ]]&br;[[&size(11){アスナ&br;&nbsp;};>アスナ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/カリン_icon.png,100x100,カリン);>カリン]]&br;[[&size(11){カリン&br;&nbsp;};>カリン]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/アカネ_icon.png,100x100,アカネ);>アカネ]]&br;[[&size(11){アカネ&br;&nbsp;};>アカネ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/トキ_icon.png,100x100);>トキ]]&br;[[&size(11){トキ&br;&nbsp;};>トキ]]|
+}}
+
+**エンジニア部 [#EngineeringClub]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/ウタハ_icon.png,100x100,ウタハ);>ウタハ]]&br;[[&size(11){ウタハ&br;&nbsp;};>ウタハ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ヒビキ_icon.png,100x100,ヒビキ);>ヒビキ]]&br;[[&size(11){ヒビキ&br;&nbsp;};>ヒビキ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/コトリ_icon.png,100x100,コトリ);>コトリ]]&br;[[&size(11){コトリ&br;&nbsp;};>コトリ]]|
+}}
+
+**&ref(img/Club_Icon_Veritas.png,nolink,zoom,85x85);ヴェリタス [#Veritas]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/チヒロ_icon.png,100x100,チヒロ);>チヒロ]]&br;[[&size(11){チヒロ&br;&nbsp;};>チヒロ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/マキ_icon.png,100x100,マキ);>マキ]]&br;[[&size(11){マキ&br;&nbsp;};>マキ]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/ハレ_icon.png,100x100,ハレ);>ハレ]]&br;[[&size(11){ハレ&br;&nbsp;};>ハレ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/コタマ_icon.png,100x100,コタマ);>コタマ]]&br;[[&size(11){コタマ&br;&nbsp;};>コタマ]]|
+}}
+
+**トレーニング部 [#AthleticsTrainingClub]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/スミレ_icon.png,100x100,スミレ);>スミレ]]&br;[[&size(11){スミレ&br;&nbsp;};>スミレ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/レイ_icon.png,100x100);>レイ]]&br;[[&size(11){レイ&br;&nbsp;};>レイ]]|
+}}
+
+**&ref(img/Club_Icon_特異現象捜査部.png,nolink,zoom,85x85);特異現象捜査部 [#SuperPhenomenonTaskForce]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ヒマリ_icon.png,100x100,ヒマリ);>ヒマリ]]&br;[[&size(11){ヒマリ&br;&nbsp;};>ヒマリ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/エイミ_icon.png,100x100,エイミ);>エイミ]]&br;[[&size(11){エイミ&br;&nbsp;};>エイミ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ケイ_icon2.png,100x100,ケイ);>ケイ]]&br;[[&size(11){ケイ&br;&nbsp;};>ケイ]]|
+}}
+
+**疑似科学部 [#SuspectedScienceClub]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ミライ_icon.png,100x100,ミライ);>ミライ]]&br;[[&size(11){ミライ&br;&nbsp;};>ミライ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ツバサ_icon.png,100x100,ミライ);>ツバサ]]&br;[[&size(11){ツバサ&br;&nbsp;};>ツバサ]]|
+}}
+
+----
+*&ref(img/School_Icon_REDWINTER2.png,nolink,zoom,85x85);レッドウィンター連邦学園 [#redwinter]
+**レッドウィンター事務局 [#RedWinterOffice]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/チェリノ_icon.png,100x100,チェリノ);>チェリノ]]&br;[[&size(11){チェリノ&br;&nbsp;};>チェリノ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/トモエ_仮icon.png,100x100,トモエ);>トモエ]]&br;[[&size(11){トモエ&br;&nbsp;};>トモエ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/マリナ_仮icon.png,100x100,マリナ);>マリナ]]&br;[[&size(11){マリナ&br;&nbsp;};>マリナ]]|
+}}
+
+**227号特別クラス [#SpecOpsNo227]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/ノドカ_icon.png,100x100,ノドカ);>ノドカ]]&br;[[&size(11){ノドカ&br;&nbsp;};>ノドカ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/シグレ_仮icon.png,100x100,シグレ);>シグレ]]&br;[[&size(11){シグレ&br;&nbsp;};>シグレ]]|
+}}
+
+**知識解放戦線 [#KnowledgeLiberationFront]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/メル_icon2.png,100x100,メル);>メル]]&br;[[&size(11){メル&br;&nbsp;};>メル]]|
+
+|CENTER:BGCOLOR(#E6D695):★2&br;[[&ref(img/モミジ_icon2.png,100x100,モミジ);>モミジ]]&br;[[&size(11){モミジ&br;&nbsp;};>モミジ]]|
+}}
+
+**工務部 [#LaborParty]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ミノリ_icon.png,100x100,ミノリ);>ミノリ]]&br;[[&size(11){ミノリ&br;&nbsp;};>ミノリ]]|
+}}
+
+**出版部 [#Publishing]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ヤクモ_icon.png,100x100,ヤクモ);>ヤクモ]]&br;[[&size(11){ヤクモ&br;&nbsp;};>ヤクモ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/タカネ_icon.png,100x100,タカネ);>タカネ]]&br;[[&size(11){タカネ&br;&nbsp;};>タカネ]]|
+}}
+
+
+----
+*&ref(img/School_Icon_GSC.png,nolink,zoom,85x85);連邦生徒会 [#GeneralStudentCouncil]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/連邦生徒会長_icon.png,100x100);>連邦生徒会長]]&br;[[&size(11){連邦生徒会長&br;&nbsp;};>連邦生徒会長]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/リン_icon.png,100x100);>リン]]&br;[[&size(11){リン&br;&nbsp;};>リン]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/モモカ_icon.png,100x100);>モモカ]]&br;[[&size(11){モモカ&br;&nbsp;};>モモカ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/アユム_icon.png,100x100);>アユム]]&br;[[&size(11){アユム&br;&nbsp;};>アユム]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/カヤ_icon.png,100x100);>カヤ]]&br;[[&size(11){カヤ&br;&nbsp;};>カヤ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/アオイ_icon.png,100x100);>アオイ]]&br;[[&size(11){アオイ&br;&nbsp;};>アオイ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ハイネ_icon.png,100x100);>ハイネ]]&br;[[&size(11){ハイネ&br;&nbsp;};>ハイネ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/スモモ_icon.png,100x100);>スモモ]]&br;[[&size(11){スモモ&br;&nbsp;};>スモモ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/連邦生徒会長（金髪）_icon.png,100x100,連邦生徒会長（金髪）);>連邦生徒会長（金髪）]]&br;[[&size(11){連邦生徒会長&br;（金髪）};>連邦生徒会長（金髪）]]|
+}}
+
+
+----
+*&ref(img/School_Icon_WILDHUNT.png,nolink,zoom,85x85);ワイルドハント芸術学院 [#wildhunt]
+**寮監隊 [#Prefects]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/アキラ_icon.png,100x100,アキラ);>アキラ]]&br;[[&size(11){アキラ&br;&nbsp;};>アキラ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ヒロミ_icon.png,100x100,ヒロミ);>ヒロミ]]&br;[[&size(11){ヒロミ&br;&nbsp;};>ヒロミ]]|
+}}
+
+**オカルト研究会（第4寮404号室） [#OcultSociety]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/エリ_icon.png,100x100,エリ);>エリ]]&br;[[&size(11){エリ&br;&nbsp;};>エリ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/カノエ_icon.png,100x100,カノエ);>カノエ]]&br;[[&size(11){カノエ&br;&nbsp;};>カノエ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/レナ_icon.png,100x100,レナ);>レナ]]&br;[[&size(11){レナ&br;&nbsp;};>レナ]]|
+}}
+
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ツムギ_icon.png,100x100,ツムギ);>ツムギ]]&br;[[&size(11){ツムギ&br;&nbsp;};>ツムギ]]|
+
+
+}}
+
+**特殊交易部（第5寮402号室） [#FreeTradeCartel]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ミヨ_icon.png,100x100,ミヨ);>ミヨ]]&br;[[&size(11){ミヨ&br;&nbsp;};>ミヨ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/フユ_icon.png,100x100,フユ);>フユ]]&br;[[&size(11){フユ&br;&nbsp;};>フユ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/リツ_icon.png,100x100,リツ);>リツ]]&br;[[&size(11){リツ&br;&nbsp;};>リツ]]|
+}}
+
+----
+*&ref(img/School_Icon_SRT.png,nolink,zoom,85x85);SRT特殊学園 [#SRT]
+**&ref(img/Club_Icon_RABBITplatoon_1.png,nolink,zoom,85x85);RABBIT小隊 [#RABBITSquad]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ミヤコ_icon.png,100x100,ミヤコ);>ミヤコ]]&br;[[&size(11){ミヤコ&br;&nbsp;};>ミヤコ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/サキ_icon2.png,100x100,サキ);>サキ]]&br;[[&size(11){サキ&br;&nbsp;};>サキ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/モエ_icon.png,100x100,モエ);>モエ]]&br;[[&size(11){モエ&br;&nbsp;};>モエ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ミユ_icon.png,100x100);>ミユ]]&br;[[&size(11){ミユ&br;&nbsp;};>ミユ]]|
+}}
+
+**&ref(img/Club_Icon_FOXplatoon.png,nolink,zoom,85x85);FOX小隊 [#FOXSquad]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/ニコ_icon.png,100x100);>ニコ]]&br;[[&size(11){ニコ&br;&nbsp;};>ニコ]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/クルミ_icon.png,100x100);>クルミ]]&br;[[&size(11){クルミ&br;&nbsp;};>クルミ]]|
+
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/オトギ_icon2.png,100x100);>オトギ]]&br;[[&size(11){オトギ&br;&nbsp;};>オトギ]]|
+
+}}
+
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ユキノ_icon.png,100x100);>ユキノ]]&br;[[&size(11){ユキノ&br;&nbsp;};>ユキノ]]|
+}}
+
+
+----
+*&ref(img/School_Icon_ETC.png,nolink,zoom,85x85);所属不明・所属なし [#UnknownAndNon]
+**シッテムの箱 [#ShittimChest]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/アロナ_icon.png,100x100,アロナ);>アロナ]]&br;[[&size(11){アロナ&br;&nbsp;};>アロナ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ARONA_icon.png,100x100,プラナ);>プラナ]]&br;[[&size(11){プラナ&br;&nbsp;};>プラナ]]|
+}}
+
+**エンジェル24 [#Angel24]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ソラ_icon.png,100x100,ソラ);>ソラ]]&br;[[&size(11){ソラ&br;&nbsp;};>ソラ]]|
+}}
+
+**カイテンジャー [#Kaitenger]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/カイテンレッド_icon.png,100x100,カイテンレッド,カイテンレッド);>カイテンジャー#red]]&br;[[&size(11){カイテンレッド&br;&nbsp;};>カイテンジャー#red]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/カイテンブラック_icon.png,100x100,カイテンブラック,カイテンブラック);>カイテンジャー#black]]&br;[[&size(11){カイテンブラック&br;&nbsp;};>カイテンジャー#black]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/カイテングリーン_icon.png,100x100,カイテングリーン,カイテングリーン);>カイテンジャー#green]]&br;[[&size(11){カイテングリーン&br;&nbsp;};>カイテンジャー#green]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/カイテンイエロー_icon.png,100x100,カイテンイエロー,カイテンイエロー);>カイテンジャー#yellow]]&br;[[&size(11){カイテンイエロー&br;&nbsp;};>カイテンジャー#yellow]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/カイテンピンク_icon.png,100x100,カイテンピンク,カイテンピンク);>カイテンジャー#pink]]&br;[[&size(11){カイテンピンク&br;&nbsp;};>カイテンジャー#pink]]|
+}}
+
+**七囚人 [#Prisoners]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/カイ_icon.png,100x100);>カイ]]&br;[[&size(11){カイ&br;&nbsp;};>カイ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/アケミ_icon.png,100x100);>アケミ]]&br;[[&size(11){アケミ&br;&nbsp;};>アケミ]]|
+}}
+
+**犯罪コンサルタント [#CrimeConsultant]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ニヤニヤ教授_icon.png,100x100,ニヤニヤ教授);>ニヤニヤ教授]]&br;[[&size(11){ニヤニヤ教授&br;&nbsp;};>ニヤニヤ教授]]|
+}}
+
+
+**雛鳥組 [#Hinadorigumi]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/スイコ_icon.png,100x100,スイコ);>スイコ]]&br;[[&size(11){スイコ&br;&nbsp;};>スイコ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ナゴミ_icon.png,100x100,ナゴミ);>ナゴミ]]&br;[[&size(11){ナゴミ&br;&nbsp;};>ナゴミ]]|
+
+|CENTER:BGCOLOR(#DAE9FF):NPC&br;[[&ref(img/ヨウコ_icon.png,100x100,ヨウコ);>ヨウコ]]&br;[[&size(11){ヨウコ&br;&nbsp;};>ヨウコ]]|
+}}
+----
+*コラボキャラクター [#collaboration]
+**&ref(img/School_Icon_Tokiwadai.png,nolink,zoom,85x85);常盤台中学 [#Tokiwadai]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/御坂美琴_icon.png,100x100,御坂美琴);>御坂美琴]]&br;[[&size(11){御坂美琴&br;&nbsp;};>御坂美琴]]|
+
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/食蜂操祈_icon.png,100x100,食蜂操祈);>食蜂操祈]]&br;[[&size(11){食蜂操祈&br;&nbsp;};>食蜂操祈]]|
+}}
+
+**柵川中学 [#Sakugawa]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#ACE0E6):★1&br;[[&ref(img/佐天涙子_icon.png,100x100,佐天涙子);>佐天涙子]]&br;[[&size(11){佐天涙子&br;&nbsp;};>佐天涙子]]|
+}}
+
+**その他 [#CollaborationOther]
+#style(display:flex; flex-wrap:wrap; justify-content:left; gap:0; min-width:375px; max-width:750px;){{
+|CENTER:BGCOLOR(#E3CEF2):★3&br;[[&ref(img/初音ミク_icon.png,100x100,初音ミク);>初音ミク]]&br;[[&size(11){初音ミク&br;&nbsp;};>初音ミク]]|
+}}
+
+
+*コメントフォーム [#Comments]
+#region(クリックで過去ログ一覧を開く)
+
+末尾の番号が若いほど、古いログになります。
+
+#ls2(コメント/学校別/)
+#endregion
+#pcomment(,reply,20)
+#region(&size(20){&color(red){''←板を利用する前にルールを必ずお読みください。''};};)
+#include(コメントフォームの利用ルール,notitle)
+#endregion
