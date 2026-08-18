@@ -1,0 +1,650 @@
+<templatestyles src="蔚蓝档案/styles.css" /><templatestyles src="蔚蓝档案头像/styles.css" /><templatestyles src="蔚蓝档案/helper.css" /><noinclude>{{doc}}</noinclude>{{#invoke:nav|box
+| name = 蔚蓝档案
+| title = -{zh-cn:[[File:Blue archive logo ZH-HANS Small.png|99px|link=蔚蓝档案|蔚蓝档案]]; zh-tw:[[File:Blue_archive_logo_ZH-HANT_Small.png|99px|link=蔚蓝档案|蔚蓝档案]];}-{{#Widget:largeNavbox}}{{#if: {{{ nobg | }}} | | {{背景图片|url=BlueArchive TeachersDesk CHN.jpg}}}}
+| titlestyle = background:linear-gradient(to bottom,#111F3F 0%, #111F3F 26%, #333366 26.01%, #333366 27%, #111F3F 27.01%, #111F3F 31%, #333366 31.01%, #333366 33%, #111F3F 33.01%, #111F3F 35%, #333366 35.01%, #333366 39%, #111F3F 39.01%, #111F3F 40%, #333366 40.01%, #333366 59%, #405090 59.01%, #405090 60%, #333366 60.01%, #333366 64%, #405090 64.01%, #405090 66%, #333366 66.01%, #333366 68%, #405090 68.01%,  #405090 72%, #333366 72.01%, #333366 73%, #405090 73.01%, #405090 100%);color:white;-webkit-text-fill-color:#FFF;
+| groupstyle = background:linear-gradient(to right,#AAEEFF,#DDEEFF); color:#333366; font-weight:bold
+| state = {{#ifeq: {{{1|}}} | collapsed | mw-collapsed}}
+| class = largeNavbox
+| list1 = {{#invoke:nav|box|child
+        | title = <div style="color:#00D6FA;width:0;float:left;transform:translateX(-3em);user-select:none;-webkit-user-select:none;">▰</div>[[蔚蓝档案/学生|{{荧光笔|学生|color=#FFFF00|start=93%}}]]
+        | titlestyle = background:linear-gradient(to right,#AAEEFF,#DDEEFF); color:#333366; font-weight:bold
+        | groupstyle = background:#FFFFFF
+        | state = <includeonly>{{#switch:{{{1|}}} |  | Abydos | Gehenna | Millennium | Trinity | Hyakkiyako | Shanhaijing | RedWinter | Valkyrie | SRT | Arius | Highlander | Wildhunt | Odyssey | OtherStudents | 阿拜多斯 | 格黑娜 | 千年 | 三一 | 百鬼夜行 | 山海经 | 赤冬 | 瓦尔基里 | SRT | 阿里乌斯 | 海兰德 | 狂猎 | 奥德赛 | 其他学生 | 学生 | Students | students | uncollapsed=mw-uncollapsed | mw-collapsed}}</includeonly>
+        | evenstyle = background:#FFFFFF
+        | list1 = {{tabs/core
+            |color=blue
+            |LabelBackgroundColor=
+            |LabelBorderColor=
+            |TextPadding=0px 0px
+            |TextBorderColor=#fff
+            |LabelPadding=2px 10px 2px 10px
+            |LabelColor=#FFFF00
+            |style=background-color:#00D6FA;padding:2px;border-width: 20px;color:#000000;
+            |label1 = [[File:BA_School_Abydos.png|40px|阿拜多斯|link=]] '''阿拜多斯高中'''
+            |text1 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 对策委员会
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|砂狼白子|Shiroko|砂狼 白子}} • <!--
+					-->{{BALinks|小鸟游星野|Hoshino|小鸟游 星野}} • <!--
+					-->{{BALinks|奥空绫音|Ayane|奥空 绫音}} • <!--
+					-->{{BALinks|黑见茜香|Serika|黑见 茜香}} • <!--
+					-->{{BALinks|十六夜野乃美|Nonomi|十六夜 野乃美}}
+
+				{{!}}-
+                ! class="BANavTitle"{{!}} 前阿拜多斯学生会
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|栀子梦|Yume|栀子 梦|nomo=1}}
+                {{!)}}
+            |label2 = [[File:BA_School_Gehenna.png|40px|格黑娜|link=]] '''格黑娜学园'''
+            |text2 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 万魔殿
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|羽沼真琴|Makoto|羽沼 真琴}} • <!--
+                	-->{{BALinks|枣伊吕波|Iroha|枣 伊吕波}} • <!--
+                    -->{{BALinks|丹花伊吹|Ibuki|丹花 伊吹}}  • <!--
+                    -->{{BALinks|元宫千秋|Chiaki|元宫 千秋}}  • <!--
+                    -->{{BALinks|京极皋月|Satsuki|京极 皋月}} 
+
+				{{!}}-
+				! class="BANavTitle"{{!}} 风纪委员会
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|空崎阳奈|Hina|空崎 阳奈}} • <!--
+					-->{{BALinks|天雨亚子|Ako|天雨 亚子}} • <!--
+					-->{{BALinks|银镜伊织|Iori|银镜 伊织}} • <!--
+					-->{{BALinks|火宫千夏|Chinatsu|火宫 千夏}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 便利屋68
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|陆八魔亚瑠|Aru|陆八魔 亚瑠}} • <!--
+					-->{{BALinks|鬼方佳世子|Kayoko|鬼方 佳世子}} • <!--
+					-->{{BALinks|浅黄无月|Mutsuki|浅黄 无月}} • <!--
+					-->{{BALinks|伊草遥香|Haruka|伊草 遥香}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 美食研究会
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|黑馆晴奈|Haruna|黑馆 晴奈}} • <!--
+					-->{{BALinks|狮子堂泉|Izumi|狮子堂 泉}} • <!--
+					-->{{BALinks|赤司淳子|Zunko|赤司 淳子}} • <!--
+					-->{{BALinks|鳄渊亚伽里|Akari|鳄渊 亚伽里}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 供给部
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|爱清风华|Fuuka|爱清 风华}} • <!--
+					-->{{BALinks|牛牧茱莉|Juri|牛牧 茱莉}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 急救医学部
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|冰室濑奈|Sena|冰室 濑奈}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 温泉开发部
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|鬼怒川霞|Kasumi|鬼怒川 霞}} • <!--
+					-->{{BALinks|下仓惠|Megu|下仓 惠}}
+                {{!}}-
+				! class="BANavTitle"{{!}} 闪闪发光部
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|夜樱绮罗罗|Kirara|夜樱 绮罗罗}} • <!--
+					-->{{BALinks|旗见绘里香|Erika|旗见 绘里香}}
+                {{!}}-
+				! class="BANavTitle"{{!}} 格黑娜复兴委员会
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|降旗真由美|Mayumi|降旗 真由美|nomo=1}} • <!--
+					-->{{BALinks|明乐可怜|Karen|明乐 可怜|nomo=1}} • <!--
+					-->{{BALinks|五十岚祥子|Shouko|五十岚 祥子|nomo=1}}
+                {{!)}}
+            |label3 = [[File:BA_School_Millennium.png|40px|千年|link=]] '''千年科学学园'''
+            |text3 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 研讨会
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|早濑优香|Yuuka|早濑 优香}} • <!--
+                	                -->{{BALinks|生盐乃爱|Noa|生盐 乃爱}} • <!--
+                	                -->{{BALinks|黑崎小雪|Koyuki|黑崎 小雪}} • <!--
+                	                -->{{BALinks|调月莉音|Rio|调月 莉音}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 游戏开发部
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|才羽绿|Midori|才羽 绿}} • <!--
+					-->{{BALinks|花冈柚子|Yuzu|花冈 柚子}} • <!--
+					-->{{BALinks|天童爱丽丝|Aris|天童 爱丽丝}} • <!--
+					-->{{BALinks|才羽桃井|Momoi|才羽 桃井}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 工程师部
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|猫冢响|Hibiki|猫冢 响}} • <!--
+					-->{{BALinks|白石咏叶|Utaha|白石 咏叶}} • <!--
+					-->{{BALinks|丰见亚都梨|Kotori|丰见 亚都梨}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 贝里塔斯
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|各务千寻|Chihiro|各务 千寻}} • <!--
+					-->{{BALinks|小涂真纪|Maki|小涂 真纪}} • <!--
+					-->{{BALinks|小钩晴|Hare|小钩 晴}} • <!--
+					-->{{BALinks|音濑小玉|Kotama|音濑 小玉}}
+				{{!}}-
+				! class="BANavTitle"{{!}} C&C
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|角楯花凛|Karin|角楯 花凛}} • <!--
+					-->{{BALinks|美甘宁瑠|Neru|美甘 宁瑠}} • <!--
+					-->{{BALinks|飞鸟马时|Toki|飞鸟马 时}} • <!--
+					-->{{BALinks|室笠朱音|Akane|室笠 朱音}} • <!--
+					-->{{BALinks|一之濑明日奈|Asuna|一之濑 明日奈}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 训练部
+                	{{!}} class="BANavInfo2"{{!}} {{BALinks|乙花堇|Sumire|乙花 堇}} • <!--
+					-->{{BALinks|野正丽|Rei|野正 丽}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 超现象特务部
+                	{{!}} class="BANavInfo1"{{!}} {{BALinks|和泉元英美|Eimi|和泉元 英美}} • <!--
+					-->{{BALinks|明星日鞠|Himari|明星 日鞠}} • <!--
+					-->{{BALinks|天童柯伊|Kei|天童 柯伊}}
+                {{!}}-
+				! class="BANavTitle"{{!}} 伪科学部
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|吾妻未来|Mirai|吾妻 未来|nomo=1}} • <!--
+					-->{{BALinks|羽咋翼|Tsubasa|羽咋 翼|nomo=1}} 
+                {{!)}}
+            |label4 = [[File:BA_School_Trinity.png|40px|三一|link=]] '''三一综合学园'''
+            |text4 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 茶会
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|桐藤渚|Nagisa|桐藤 渚}} • <!--
+                	-->{{BALinks|圣园弥香|Mika|圣园 弥香}} • <!--
+                	-->{{BALinks|百合园圣亚|Seia|百合园 圣亚}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 补课部
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|阿慈谷日富美|Hifumi|阿慈谷 日富美}} • <!--
+					-->{{BALinks|白洲梓|Azusa|白洲 梓}} • <!--
+					-->{{BALinks|浦和花子|Hanako|浦和 花子}} • <!--
+					-->{{BALinks|下江小春|Koharu|下江 小春}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 实现正义部
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|剑先弦生|Tsurugi|剑先 弦生}} • <!--
+					-->{{BALinks|羽川莲实|Hasumi|羽川 莲实}} • <!--
+					-->{{BALinks|静山麻白|Mashiro|静山 麻白}} • <!--
+					-->{{BALinks|仲正一花|Ichika|仲正 一花}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 放学后的甜点部
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|柚鸟夏|Natsu|柚鸟 夏}} • <!--
+					-->{{BALinks|杏山千纱|Kazusa|杏山 千纱}} • <!--
+					-->{{BALinks|栗村爱莉|Airi|栗村 爱莉}} • <!--
+					-->{{BALinks|伊原木喜美|Yoshimi|伊原木 喜美}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 救护骑士团
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|苍森美弥|Mine|苍森 美弥}} • <!--
+					-->{{BALinks|朝颜花绘|Hanae|朝颜 花绘}} • <!--
+					-->{{BALinks|鹫见芹奈|Serina|鹫见 芹奈}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 图书部
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|古关忧|Ui|古关 忧}} • <!--
+					-->{{BALinks|圆堂志美子|Shimiko|圆堂 志美子}} • <!--
+					-->{{BALinks|千爱瑠|Chieru|千爱瑠|nomo=1}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 三一自卫队
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|守月铃美|Suzumi|守月 铃美}} • <!--
+                	-->{{BALinks|宇泽玲纱|Reisa|宇泽 玲纱}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 修女会
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|歌住樱子|Sakurako|歌住 樱子}} • <!--
+					-->{{BALinks|若叶日向|Hinata|若叶 日向}} • <!--
+					-->{{BALinks|伊落玛丽|Mari|伊落 玛丽}} 
+                {{!}}-
+				! class="BANavTitle"{{!}} 辍学
+				{{!}} class = "BANavInfo1" {{!}}{{BALinks|河驹风兰舞|Rabu|河驹风 兰舞}}
+                {{!)}}
+            |label5 = [[File:BA_School_Hyakkiyako.png|40px|百鬼夜行|link=]] '''百鬼夜行联合学园'''
+            |text5 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 阴阳部
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|桑上嘉穗|Kaho|桑上 嘉穗}} • <!--
+					-->{{BALinks|和乐知世|Chise|和乐 知世}} • <!--
+					-->{{BALinks|天地妮娅|Niya|天地 妮娅}}
+				{{!}}-
+               ! class="BANavTitle"{{!}} 百花缭乱纷争调停委员会
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|葛叶(蔚蓝档案)|Kuzunoha|葛叶|nomo=1}} • <!--
+					-->{{BALinks|七棱菖蒲|Ayame|七棱 菖蒲|nomo=1}} • <!--
+					-->{{BALinks|御棱名草|Nagusa|御棱 名草}} • <!--
+                    -->{{BALinks|不破莲华|Renge|不破 莲华}} • <!--
+					-->{{BALinks|桐生桔梗|Kikyou|桐生 桔梗}} • <!--
+					-->{{BALinks|勘解由小路紫|Yukari|勘解由小路 紫}}
+				{{!}}-
+                ! class="BANavTitle"{{!}} 节庆营运管理部
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|河和静子|Shizuko|河和 静子}} • <!--
+                	-->{{BALinks|朝比奈菲娜|Pina|朝比奈 菲娜}} • <!--
+                	-->{{BALinks|里滨海香|Umika|里滨 海香}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 修行部
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|水羽三森|Mimori|水羽 三森}} • <!--
+					-->{{BALinks|勇美枫|Kaede|勇美 枫}} • <!--
+					-->{{BALinks|春日椿|Tsubaki|春日 椿}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 忍术研究部
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|久田伊树菜|Izuna|久田 伊树菜}} • <!--
+					-->{{BALinks|大野月夜|Tsukuyo|大野 月夜}} • <!--
+					-->{{BALinks|千鸟三千留|Michiru|千鸟 三千留}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 魑魅一座
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|新(蔚蓝档案)|Arata|新|nomo=1}}
+                {{!}}-
+				! class="BANavTitle"{{!}} 花鸟风月部
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|箭吹棕榈|Shuro|箭吹 棕榈|nomo=1}} • <!--
+				-->{{BALinks|虞美人(蔚蓝档案)|Kokuriko|虞美人|nomo=1}} • <!--
+				-->{{BALinks|土生蓟|Azami|土生 蓟|nomo=1}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 人力车部
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|浅草夏树|Natsuki|浅草 夏树|nomo=1}}
+                {{!}}-
+				! class="BANavTitle"{{!}} 停学中
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|狐坂若藻|Wakamo|狐坂 若藻}}
+                {{!)}}
+            |label6 = [[File:BA_School_Shanhaijing.png|40px|山海经|link=]] '''山海经高级中学'''
+            |text6 = {{(!}} class = "BANavTab" cellspacing = "0"
+               ! class="BANavTitle"{{!}} 玄龙门
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|龙华妃咲|Kisaki|龙华 妃咲}} • <!--
+                	-->{{BALinks|近卫弥奈|Mina|近卫 弥奈}} • <!--
+                	-->{{BALinks|宫内佳苗|Kanae|宫内 佳苗|nomo=1}}
+				{{!}}-
+                ! class="BANavTitle"{{!}} 玄武商会
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|朱城瑠美|Rumi|朱城 瑠美}} • <!--
+                	-->{{BALinks|鹿山丽情|Reizyo|鹿山 丽情}} 
+				{{!}}-
+				! class="BANavTitle"{{!}} 梅花园
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|春原旬|Shun|春原 旬}} • <!--
+                	-->{{BALinks|春原心菜|Kokona|春原 心菜}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 炼丹术研究会
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|药子沙耶|Saya|药子 沙耶}}
+                {{!}}-
+				! class="BANavTitle"{{!}} 京剧部
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|漆原辉夜|Kaguya|漆原 辉夜|nomo=1}}
+                {{!}}- 
+				! class="BANavTitle"{{!}} 被开除
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|申谷海|Kai|申谷 海|nomo=1}}
+                {{!)}}
+            |label7 = [[File:BA_School_RedWinter.png|40px|赤冬|link=]] '''赤冬联邦学园'''
+            |text7 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 赤冬事务局
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|连河洁莉诺|Cherino|连河 洁莉诺}} • <!--
+					-->{{BALinks|池仓玛丽娜|Marina|池仓 玛丽娜}} • <!--
+					-->{{BALinks|佐城智惠|Tomoe|佐城 智惠}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 227号特别班
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|天见和香|Nodoka|天见 和香}} • <!--
+                	-->{{BALinks|间宵时雨|Shigure|间宵 时雨}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 知识解放前线
+                	{{!}} class="BANavInfo1"{{!}} {{BALinks|秋泉红叶|Momiji|秋泉 红叶}} • <!--
+                	-->{{BALinks|姬木爱瑠|Meru|姬木 爱瑠}}
+				{{!}}-
+				! class="BANavTitle"{{!}} 劳务部
+                	{{!}} class="BANavInfo2"{{!}} {{BALinks|安守实里|Minori|安守 实里}}
+           {{!}}-
+				! class="BANavTitle"{{!}} 出版部
+                	{{!}} class="BANavInfo1"{{!}} {{BALinks|荒槙八云|Yakumo|荒槙 八云}} • <!--
+                	-->{{BALinks|三善贵音|Takane|三善 贵音}}
+                {{!)}}
+            |label8 = [[File:BA_School_Valkyrie.png|40px|女武神|link=]] '''女武神警察学园'''
+            |text8 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 生活安全局
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|中务桐乃|Kirino|中务 桐乃}} • <!--
+               		-->{{BALinks|合欢垣吹雪|Fubuki|合欢垣 吹雪}}
+				{{!}}-
+                ! class="BANavTitle"{{!}} 公安局
+                	{{!}} class="BANavInfo2"{{!}} {{BALinks|尾刃神奈|Kanna|尾刃 神奈}} • <!--
+               		-->{{BALinks|志真木乃香|Konoka|志真 木乃香}}				
+                {{!}}-
+                ! class="BANavTitle"{{!}} 矫正局
+                	{{!}} class="BANavInfo1"{{!}} {{BALinks|监原美铃|Misuzu|监原 美铃|nomo=1}}
+                {{!)}}
+            |label9 = [[File:BA_School_SRT.png|40px|SRT|link=]] '''SRT特殊学园'''
+            |text9 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} RABBIT小队
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|月雪宫子|Miyako|月雪 宫子}} • <!--
+					-->{{BALinks|空井咲|Saki|空井 咲}} • <!--
+					-->{{BALinks|霞泽美游|Miyu|霞泽 美游}} • <!--
+					-->{{BALinks|风仓萌|Moe|风仓 萌}}
+				{{!}}-
+		        ! class="BANavTitle"{{!}} FOX小队
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|七度雪乃|Yukino|七度 雪乃|nomo=1}} • <!--
+					-->{{BALinks|吉野妮可|Niko|吉野 妮可}} • <!--
+					-->{{BALinks|高仓胡桃|Kurumi|高仓 胡桃}} • <!--
+					-->{{BALinks|天神山音葵|Otogi|天神山 音葵}}
+                {{!)}}
+            |label10 = [[File:BA_School_Arius.png|40px|阿里乌斯|link=]] '''阿里乌斯分校'''
+            |text10 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 阿里乌斯特殊小队
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|槌永日和|Hiyori|槌永 日和}} • <!--
+					-->{{BALinks|戒野美咲|Misaki|戒野 美咲}} • <!--
+					-->{{BALinks|秤亚津子|Atsuko|秤 亚津子}} • <!--
+					-->{{BALinks|锭前纱织|Saori|锭前 纱织}}
+                    {{!}}-
+                ! class="BANavTitle"{{!}} 尼科米底亚部队
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|梯昴|Subaru|梯 昴}} • <!--
+					-->{{BALinks|立木迈亚|Maia|立木 迈亚|nomo=1}}
+                {{!)}}
+            |label11 = [[File:BA_School_Highlander.png|40px|海兰德|link=]] '''海兰德铁道学园 '''
+            |text11 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 中央控制中心
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|橘光|Hikari|橘 光}} • <!--
+					-->{{BALinks|橘希望|Nozomi|橘 希望}}
+                {{!}}-
+                ! class="BANavTitle"{{!}} 监理室
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|朝雾周防|Suou|朝雾 周防|nomo=1}}
+                {{!}}-
+                ! class="BANavTitle"{{!}} 货物输送管理部
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|内海青叶|Aoba|内海 青叶}}
+                {{!)}}
+            |label12 = [[File:BA_School_Wildhunt.png|40px|狂猎|link=]] '''狂猎艺术学园 '''
+            |text12 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 艺术评议会
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|云类鹫真奈美|Manami|云类鹫 真奈美|nomo=1}}
+
+                {{!}}-
+                ! class="BANavTitle"{{!}} 神秘学研究会
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|椎名纺希|Tsumugi|椎名 纺希|nomo=1}} • <!--
+					-->{{BALinks|白尾绘里|Eri|白尾 绘里}} • <!--
+					-->{{BALinks|板垣鹿江|Kanoe|板垣 鹿江}} • <!--
+					-->{{BALinks|衣斐蕾娜|Rena|衣斐 蕾娜}}
+                {{!}}-
+                ! class="BANavTitle"{{!}} 舍监队
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|清澄晶|Akira|清澄 晶|nomo=1}} • <!--
+					-->{{BALinks|裕美(蔚蓝档案)|Hiromi|裕美|nomo=1}}
+
+                {{!}}-
+                ! class="BANavTitle"{{!}} 特殊交易部
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|樱井美代|Miyo|樱井 美代}} • <!--
+					-->{{BALinks|若狭冬优|Fuyu|若狭 冬优}} • <!--
+					-->{{BALinks|薄叶律|Ritsu|薄叶 律}}
+                {{!)}}
+			|label13 = [[File:BA_School_Odyssey.png|40px|奥德赛|link=]]'''奥德赛海洋高中'''
+			|text13 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 三叉戟
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|小森澄香|Sumika|小森 澄香|nomo=1}}
+                {{!)}}
+			|label14 = [[File:BA_School_GSC.png|40px|联邦学生会|link=]]其他学生
+			|text14 = {{(!}} class = "BANavTab" cellspacing = "0"
+                ! class="BANavTitle"{{!}} 联邦学生会
+                {{!}} class="BANavInfo1"{{!}} {{BALinks|伪联邦学生会长||联邦学生会长|nomo=1}} • <!--
+					-->{{BALinks|七神琳|Rin|七神 琳|nomo=1}} • <!--
+					-->{{BALinks|由良木桃香|Momoka|由良木 桃香|nomo=1}} • <!--
+					-->{{BALinks|不知火花耶|Kaya|不知火 花耶|nomo=1}} • <!--
+					-->{{BALinks|岩柜步梦|Ayumu|岩柜 步梦|nomo=1}} • <!--
+					-->{{BALinks|扇喜葵|Aoi|扇喜 葵|nomo=1}} • <!--
+					-->{{BALinks|灰音|Haine|灰音|nomo=1}} • <!--
+					-->{{BALinks|李(蔚蓝档案)|Sumomo|李|nomo=1}}
+
+				{{!}}-
+				! class = "BANavTitle" {{!}} 夏莱
+				{{!}} class = "BANavInfo2" {{!}} {{BALinks|阿洛娜|Arona|nomo=1}} • <!--
+					-->{{BALinks|普拉娜|Plana|nomo=1}} • <!--
+					-->{{BALinks|空(蔚蓝档案)|Sora|空|nomo=1}}
+
+                {{!}}-
+				! class = "BANavTitle" {{!}} 克洛诺斯学园 
+				{{!}} class = "BANavInfo1" {{!}} {{BALinks|风卷麻衣|Mai|风卷 麻衣|nomo=1}} • <!--
+					-->{{BALinks|川流诗音|Shinon|川流 诗音|nomo=1}}
+
+                {{!}}-
+				! class = "BANavTitle" {{!}} 所属不明 
+				{{!}} class = "BANavInfo2" {{!}}{{BALinks|栗滨明美|Akemi|栗滨 明美|nomo=1}} • <!--
+					-->{{BALinks|笑面教授|Niyaniya|笑面教授|nomo=1}} • <!--
+					-->{{BALinks|密井京子|Kyouko|密井 京子|nomo=1}}
+
+                {{!}}-
+				! class="BANavTitle"{{!}} 雏鸟组
+                {{!}} class="BANavInfo1"{{!}}{{BALinks|乌头尾阳子|Youko|乌头尾 阳子|nomo=1}} • <!--
+                	-->{{BALinks|鹰野主翠子|Suiko|鹰野主 翠子|nomo=1}} • <!--
+                	-->{{BALinks|五百雀和美|Nagomi|五百雀 和美|nomo=1}}
+
+				{{!}}-
+				! class="BANavTitle"{{!}} 联动角色
+                {{!}} class="BANavInfo2"{{!}} {{BALinks|初音未来(蔚蓝档案)|Miku|初音 未来}} • <!--
+					-->{{BALinks|御坂美琴(蔚蓝档案)|Mikoto|御坂 美琴}} • <!--
+					-->{{BALinks|食蜂操祈(蔚蓝档案)|Misaki_RT|食蜂 操祈}} • <!--
+					-->{{BALinks|佐天泪子(蔚蓝档案)|Ruiko|佐天 泪子}}
+                {{!)}}
+			|DefaultTab = {{#switch:{{{1|}}}|Abydos = 1|Gehenna = 2|Millennium = 3|Trinity = 4|Hyakkiyako = 5|Shanhaijing = 6|RedWinter = 7|Valkyrie = 8|SRT = 9|Arius = 10| Highlander = 11 | Wildhunt =12 | Odyssey =13 | OtherStudents = 14 |阿拜多斯 = 1 | 格黑娜 = 2| 千年 = 3 | 三一 = 4 | 百鬼夜行 = 5 | 山海经 = 6 | 赤冬= 7 | 瓦尔基里 = 8 | SRT = 9 | 阿里乌斯 = 10 | 海兰德 = 11 | 狂猎 = 12 | 奥德赛 = 13 | 其他学生 = 14 | #default = 1}}
+        }}
+    }}
+
+|list2 = {{#invoke:nav|box|child
+	| title = <div style="color:#00D6FA;width:0;float:left;transform:translateX(-3em);user-select:none;-webkit-user-select:none;">▰</div>{{荧光笔|世界观|color=#FFFF00|start=93%}}
+	| titlestyle = background:linear-gradient(to right,#AAEEFF,#DDEEFF); color:#333366; font-weight:bold;
+	| state = <includeonly>{{#switch:{{{1|}}} |  | World | world | 世界观 | uncollapsed=mw-uncollapsed | mw-collapsed}}</includeonly>
+ 	| list1 =  {{Navbox subgroup
+		|groupstyle = background:linear-gradient(to right,#00D6FA 0%, #00D6FA 5%, #FFFF00 5.01%, #FFFF00 8%, #00D6FA 8.01%, #00D6FA 15%, #27C7E7 100%); color:#333366; width:5.55%; 
+		|evenstyle = background:#DDEEFF
+		|group1 = 学校
+		|list1 = [[阿拜多斯高中]] • <!--
+			-->[[格黑娜学园]] • <!--
+			-->[[千年科学学园]] • <!--
+			-->[[三一综合学园]] • <!--
+			-->[[百鬼夜行联合学园]] • <!--
+			-->[[山海经高级中学]] • <!--
+			-->[[赤冬联邦学园]] • <!--
+			-->[[女武神警察学园]] • <!--
+			-->[[SRT特殊学园]] • <!--
+			-->[[阿里乌斯分校]] • <!--
+			-->[[海兰德铁道学园]] • <!--
+			-->[[克洛诺斯学园]] • <!--
+			-->[[狂猎艺术学园]] • <!--
+			-->[[奥德赛海洋高中]]
+
+		|group2 = 组织
+		|list2 = [[夏莱]] • <!--
+			-->[[联邦学生会]] • <!--
+			-->[[盖玛特里亚]]（[[黑色西装人]]/[[玛艾斯托洛]]/[[德卡考玛尼]]/[[贝阿朵莉切(蔚蓝档案)|<del>贝阿朵莉切</del>]]/[[地下生活者]]） • <!--
+			-->[[凯撒集团]] • <!--
+			-->[[十字神名]]（[[马尔库特]]/[[艾茵(蔚蓝档案)|艾茵]]/[[索芙]]/[[奥茹]]） • <!--
+			-->[[圣奈芙蒂斯集团]] • <!--
+            -->[[七囚人]]{{注释||类似于组织的代号，并非真正的组织}} • <!--
+            -->[[太妹组织]] • <!--
+            -->[[钢盔团]] • <!--
+            -->[[暴走族]]
+
+		|group3 = 角色
+		|list3 = [[老师(蔚蓝档案)|老师]] • <!--
+			-->[[普雷纳帕特斯]]
+
+		|group4 = 地区
+		|list4 = [[基沃托斯]]
+
+        |group5 = 用语
+		|list5 = [[七之古则]] • <!--
+        -->[[MomoTalk]]
+		}}
+	}}
+
+|list3 = {{#invoke:nav|box|child
+	| title = <div style="color:#00D6FA;width:0;float:left;transform:translateX(-3em);user-select:none;-webkit-user-select:none;">▰</div>{{荧光笔|泛媒体|color=#FFFF00|start=93%}}
+	| titlestyle = background:linear-gradient(to right,#AAEEFF,#DDEEFF); color:#333366; font-weight:bold;
+	| state = <includeonly>{{#switch:{{{1|}}} |  | Media | media | 泛媒体 | uncollapsed=mw-uncollapsed | mw-collapsed}}</includeonly>
+ 	| list1 =  {{Navbox subgroup
+		|groupstyle = background:linear-gradient(to right,#00D6FA 0%, #00D6FA 5%, #FFFF00 5.01%, #FFFF00 8%, #00D6FA 8.01%, #00D6FA 15%, #27C7E7 100%); color:#333366; width:5.55%; 
+		|evenstyle = background:#DDEEFF
+		|group1 = 音乐
+		|list1 = {{Navbox subgroup
+			|groupstyle = background:#AAEEFF
+			|evenstyle = background:#DDEEFF
+			|group1 = <center>[[蔚蓝档案原声带|原声带]]</center>
+			|list1 = {{plate|日服{{注释||简中服也采用这套分辑标准}}|bcolor=#00D6FA|lcolor=#00D6FA|fcolor=#000000}}<!--
+				--> [[蔚蓝档案原声带#Vol.1|Vol.1]] • <!--
+				--> [[蔚蓝档案原声带#Vol.2|Vol.2]] • <!--
+				--> [[蔚蓝档案原声带#Vol.3|Vol.3]] • <!--
+				--> [[蔚蓝档案原声带#Vol.4|Vol.4]]([[Unwelcome School]]) • <!--
+				--> [[蔚蓝档案原声带#Vol.5|Vol.5]] • <!--
+				--> [[蔚蓝档案原声带#Vol.6|Vol.6]] • <!--
+				--> [[蔚蓝档案原声带#Vol.7|Vol.7]] • <!--
+				--> [[蔚蓝档案原声带#Blue Archive Extra Soundtrack|Extra]] <!--
+				-->{{plate|国际服|bcolor=#00D6FA|lcolor=#00D6FA|fcolor=#000000}}<!--
+				--> [[蔚蓝档案原声带#BLUE ARCHIVE 1ST ANNIVERSARY|1ST ANNIVERSARY]] • <!--
+				--> [[蔚蓝档案原声带#BLUE ARCHIVE 2ND ANNIVERSARY|2ND ANNIVERSARY]] • <!--
+				--> [[蔚蓝档案原声带#BLUE ARCHIVE 2.5th ANNIVERSARY|2.5th ANNIVERSARY]]
+
+			|group2 = <center>日服相关</center>
+			|list2 = {{Navbox subgroup
+			  |groupstyle = background:#AAEEFF
+			  |evenstyle = background:#DDEEFF
+			  |evenodd = swap
+			  |list1 = {{plate|主题曲|bcolor=#00D6FA|lcolor=#00D6FA|fcolor=#000000}}<!--
+				--> [[Clear Morning]] <!--
+				-->{{plate|周年曲|bcolor=#00D6FA|lcolor=#00D6FA|fcolor=#000000}}<!--
+				--> [[光辉夏日|{{lj|かがやきサマーデイズ}}]] • <!--
+				--> [[Wonder Funny Harmony|{{lj|ワンダー・ファニー・ハーモニー}}]] • <!--
+				--> [[澄澈的碧空、悸动的心|{{lj|澄んだ青空、萌ゆる心}}]] • <!--
+				--> [[谢谢，今后也请多指教。|{{lj|ありがとう、そしてこれからも。}}]] • <!--
+				--> [[Let's Go With…]]
+			  |list2 = {{plate|其他|bcolor=#00D6FA|lcolor=#00D6FA|fcolor=#000000}}<!--
+				--> [[Blue New World]] • <!--
+				--> [[向着闪耀的未来|{{lj|キラメクMiLieへ}}]] • <!--
+				--> [[我们的任务|{{lj|わたしたちのクエスト}}]] • <!--
+				--> [[LA LA RUN!]] • <!--
+				--> [[全力绝对Come True|{{lj|全力絶対Come☆True}}]]
+				    }}
+
+			|group3 = <center>国际服相关</center>
+			|list3 = {{plate|主题曲|bcolor=#00D6FA|lcolor=#00D6FA|fcolor=#000000}}<!--
+				--> [[Target for Love]] <!--
+				-->{{plate|周年曲|bcolor=#00D6FA|lcolor=#00D6FA|fcolor=#000000}}<!--
+				--> [[Thanks to]] • <!--
+				--> [[Kokoro Gradation]] <!--
+				-->{{plate|其他|bcolor=#00D6FA|lcolor=#00D6FA|fcolor=#000000}}<!--
+				--> [[Strawberry milk complex|{{lang|ko|딸기우유 콤플렉스}}]] • <!--
+				--> [[Mint Choco Days]] • <!--
+				--> [[It Will Be Alright|{{lang|ko|괜찮아, 지금 이대로}}]] • <!--
+				--> [[花，风，汝]] • <!--
+				--> [[Twinkle Magic|Twinkle☆Magic]] • <!--
+				--> [[Love Parade]] • <!--
+				--> [[温度|{{lj|溫度}}]] • <!--
+				--> [[The Incandescent Blue and the Comet|{{lang|ko|따뜻한 푸름과 꼬리별}}]] • <!--
+				--> [[Art is Now]] • <!--
+				--> [[Starlight Connect]] • <!--
+				--> [[Protocol SUPERNOVA]]
+
+			|group4 = <center>简中服相关</center>
+			|list4 = {{plate|主题曲|bcolor=#00D6FA|lcolor=#00D6FA|fcolor=#000000}}<!--
+				--> [[Blue Canvas(蔚蓝档案)|Blue Canvas]] <!--
+				-->{{plate|周年曲|bcolor=#00D6FA|lcolor=#00D6FA|fcolor=#000000}}<!--
+				--> [[可爱补习法]] • <!--
+				--> [[向着黎明奔去]] • <!--
+				--> [[有时候的时候]] • <!--
+				--> [[全速向光]] <!--
+				-->{{plate|其他|bcolor=#00D6FA|lcolor=#00D6FA|fcolor=#000000}}<!--
+				--> [[青空Magic Day]] • <!--
+				--> [[准备出发！]] • <!--
+				--> [[JUMP！BEAT！PLAY！]] • <!--
+				--> [[Do you wanna kiss angel]] • <!--
+				--> [[手心里的明天]]
+
+			|group5 = <center>游戏活动曲</center>
+			|list5 = [[温柔的回忆|{{lj|優しさの記憶}}]] • <!--
+				--> [[梦路之花|{{lj|夢路の花}}]] • <!--
+				--> [[多彩画布|{{lj|彩りキャンバス}}]] • <!--
+				--> [[Paint It Now]] • <!--
+				--> [[朋友的一步|{{lj|トモダチOneStep}}]] • <!--
+				--> [[夕阳下的约定|{{lj|夕映えの約束}}]] • <!--
+				--> [[Romantic Seaside]] • <!--
+				--> [[Someday Certainly]] • <!--
+				--> {{lj|[[憧れの残響]]}}
+
+			|group6 = <center>TV动画</center>
+			|list6 = [[青春档案(蔚蓝档案)|{{lj|青春のアーカイブ}}]] • <!--
+				-->[[正午天空的月亮|{{lj|真昼の空の月}}]]
+
+			|group7 = <center>角色歌系列</center>
+			|list7 ={{Navbox subgroup
+				|groupstyle = background:#AAEEFF
+				|evenstyle = background:#DDEEFF
+				|evenodd = swap
+				|group1 = 青春合奏
+				|list1 = [[每天都在一起|{{lj|エブリディいっしょ♪}}]] • <!--
+				--> [[Get Over the World]] • <!--
+				--> [[一日一恶 Let's go!|{{lj|一日一惡★レッツゴー！}}]] • <!--
+				--> [[忍术研究部！现在参见！之卷。|{{lj|忍術研究部！只今参上！の巻。}}]] • <!--
+				--> [[牵手 Happy End|{{lj|手つなぎハッピーエンド}}]] • <!--
+				--> [[芭菲日记|{{lj|パフェダイアリーズ}}]] • <!--
+				--> [[美食追求之道 我开动了！|{{lj|美食追求の道 ～いただきます!～}}]] • <!--
+				--> [[持续前行的兔子们|{{lj|進み続ける兎たち}}]] • <!--
+				--> [[一起的约定|{{lj|一緒の約束}}]] • <!--
+				--> [[纯真的存在意义|{{lj|純真レゾンデートル}}]] • <!--
+				--> [[晴朗修行|{{lj|うららか☆SYUGYOU}}]] • <!--
+				--> [[Pat Lamp Harmony!|{{lj|パトランプハーモニー!}}]] • <!--
+				--> [[笑容 花丸 Happy Day|{{lj|笑顔 はなまる Happy Day}}]] • <!--
+				--> [[发明！浪漫！Engineer Dream!!|{{lj|発明！ロマン！Engineer Dream！！}}]] • <!--
+				--> [[黑翼鸣奏的正义|{{lj|黒翼が奏でる正義}}]] • <!--
+				--> [[出发行进！海兰德！！|{{lj|出発進行！ハイランダー！！}}]] • <!--
+				--> {{lj|[[温泉 - ONSEN -]]}} • <!--
+				--> [[笑容庆典哇咻！|{{lj|笑顔お祭りわっしょい!}}]] • <!--
+				--> [[特殊交易部停不下来|{{lj|特殊交易部はやめられない}}]]
+
+				|group2 = 牵绊对白
+				|list2 = [[步行|{{lj|あゆみ}}]] • <!--
+				--> [[这就是我的冷酷！？|{{lj|これが私のハードボイルド！？}}]] • <!--
+				--> [[我就是喜欢的说！|{{lj|好きなんです!}}]] • <!--
+				--> [[暖暖洋洋PEACE|{{lj|ぷかぷかぴ～す}}]] • <!--
+				--> [[在主公身旁忍忍忍|{{lj|主殿のお傍でニンニンニン}}]] • <!--
+				--> [[月导|{{lj|月導}}]] • <!--
+				--> [[无法控制的情感变量|{{lj|コントロールできない感情という変数}}]] • <!--
+				--> [[勇者爱丽丝的大冒险！|{{lj|勇者アリスの大冒険！}}]] • <!--
+				--> [[黎明咖啡的芬芳|{{lj|夜明けのコーヒーの香り}}]] • <!--
+				--> [[Victory Sky]] • <!--
+				--> [[Walking Night]] • <!--
+				--> [[当下调和 待后甘醇|{{lj|イマハカラメル ―Sweeten Up Later}}]] • <!--
+				--> [[憧憬的日子|{{lj|憧れの日々}}]] • <!--
+				--> [[Hand in Hand, Heart in Heart]] • <!--
+				--> [[记忆与记录之间|{{lj|記憶と記録の間に}}]] • <!--
+				--> [[看板娘的秘密素颜|{{lj|看板娘のヒミツ素顔}}]] • <!--
+				--> [[明日奈的随心所欲？|{{lj|アスナのまにまに？}}]] • <!--
+				--> [[编织时间|{{lj|紡ぐ時間}}]] • <!--
+				--> [[Happy Smiley|{{lj|Happy×Smiley}}]] • <!--
+				--> [[在温暖的身旁，托付羽翼|{{lj|温もりのそばで、羽を預けて}}]] • <!--
+				--> [[我会变得幸福的|{{lj|幸せになるよ}}]] • <!--
+				--> [[抓住希望之空|{{lj|つかむ希望の空}}]] • <!--
+				--> [[黑崎小雪胡闹乱来 ALL OK!|{{lj|黒崎コユキはハチャメチャ ALL OK!}}]] • <!--
+				--> [[在那一滴里|{{lj|その一滴に}}]] • <!--
+				--> [[挺直腰杆|{{lj|背筋を伸ばして}}]] • <!--
+				--> [[传递的距离，交织的色彩|{{lj|伝う距離、綾なす色}}]] • <!--
+				--> [[I May…]]
+				}}
+			}}
+
+		|group2 = 映画
+		|list2 = PV（1st • 2nd • 一周年庆 3rd • 二周年庆 4th • 4.5th • 三周年庆 5th • 国服首曝 • 6th） • <!--
+			-->[[彩奈频道]] • <!--
+			-->[[阿洛普拉频道]] • <!--
+			-->1.5周年纪念动画 • <!--
+			-->beautiful day dreamer • <!--
+			-->[[蔚蓝档案/电视动画|电视动画]]
+
+		|group3 = [[蔚蓝档案/出版物|出版物]]
+		|list3 = [[蔚蓝档案/出版物#官方漫画选集|Blue Archive Comic Anthology]] • <!--
+			-->[[蔚蓝档案/出版物#美术设定集|BLUE ARCHIVE OFFICIAL ARTWORKS]] • <!--
+			-->[[蔚蓝档案/出版物#基沃托斯晄轮大祭 Other side stories|基沃托斯晄轮大祭 Other side stories]] • <!--
+			-->[[蔚蓝档案/出版物#便利屋68业务日志|便利屋68业务日志]] • <!--
+			-->[[蔚蓝档案/出版物#游戏开发部大冒险！|游戏开发部大冒险！]] • <!--
+			-->[[蔚蓝档案/出版物#Blue Archive! 四格漫画|Blue Archive! 四格漫画]] • <!--
+			-->[[蔚蓝档案/出版物#国际服四格漫画|国际服四格漫画]] • <!--
+			-->[[蔚蓝档案/出版物#青春记录|青春记录]] • <!--
+			-->[[蔚蓝档案/出版物#动画设定资料集|TV动画设定资料集]]
+		}}
+	}}
+
+|list4 ={{#invoke:nav|box|child
+	| title = <div style="color:#00D6FA;width:0;float:left;transform:translateX(-3em);user-select:none;-webkit-user-select:none;">▰</div>{{荧光笔|其他|color=#FFFF00|start=93%}}
+	| titlestyle = background:linear-gradient(to right,#AAEEFF,#DDEEFF); color:#333366; font-weight:bold;
+	| state = <includeonly>{{#switch:{{{1|}}} |  | Others | others | 其他 | uncollapsed=mw-uncollapsed | mw-collapsed}}</includeonly>
+ 	| list1 =  {{Navbox subgroup
+		|groupstyle = background:linear-gradient(to right,#00D6FA 0%, #00D6FA 5%, #FFFF00 5.01%, #FFFF00 8%, #00D6FA 8.01%, #00D6FA 15%, #27C7E7 100%); color:#333366; width:5.55%; 
+		|evenstyle = background:#DDEEFF
+		|group1 = 剧情
+		|list1 = [[蔚蓝档案/主线剧情|主线剧情]] • <!--
+			-->[[蔚蓝档案/支线剧情|支线剧情]] • <!--
+			-->[[蔚蓝档案/短篇剧情|短篇剧情]] • <!--
+			-->[[蔚蓝档案/活动剧情|活动剧情]] • <!--
+			-->[[蔚蓝档案/任务剧情|任务剧情]]
+
+		|group2 = 相关列表
+		|list2 = [[蔚蓝档案/BGM|BGM]] • <!--
+            -->[[蔚蓝档案/配音|配音]] • <!--
+			-->[[蔚蓝档案/译名对照表|译名对照]] • <!--
+			-->[[蔚蓝档案/技能图标一览|技能图标一览]] • <!--
+			-->[[蔚蓝档案/成句与梗|成句与梗]] 
+
+		|group3 = 运营团队
+		|list3 = [[NEXON]] (制作&国际服代理) • <!--
+			-->[[Yostar]] (日服代理) • <!--
+			-->[[Yostar#星啸网络|星啸网络]] (简体中文服代理)
+
+		|group4 = 官方链接
+		|list4 = [https://www.bluearchive.jp/ 日服官网] • <!--
+			-->[https://bluearchive.nexon.com/home/ 国际服官网] • <!--
+			-->[https://www.bluearchive-cn.com/ 简体中文服官网] • <!--
+			-->[https://x.com/Blue_ArchiveJP/ 日服官推] • <!--
+			-->[https://x.com/EN_BlueArchive/ 国际服官推] • <!--
+			-->[https://weibo.com/6011443154/ 简体中文服官方微博] • <!--
+			-->[https://space.bilibili.com/3493265644980448 简体中文服官方bilibili]
+		}}
+	}}
+
+|below = <div style="position:relative;"><div style="position:absolute;top:0;left:3em;color:#00D6FA;user-select:none;-webkit-user-select:none;">►</div><span style="display:inline-block;color:#FFFFFF; text-shadow:0 0 1em #00D6FA, 0 0 0.5em #00D6FA;max-width:calc(100% - 6em - 30px);">{{HoverInline|{{lj|何気ない'''日常'''で、ほんの少しの'''奇跡'''を見つける物語。}}|在无心的'''日常'''中，发现少许'''奇迹'''的故事。}}</span><div style="position:absolute;top:0;right:3em;color:#00D6FA;user-select:none;-webkit-user-select:none;">◄</div></div>
+|belowstyle = background:linear-gradient(to bottom, #333366,#333366)}}
